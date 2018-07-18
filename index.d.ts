@@ -342,6 +342,7 @@ declare module "react-native-image-crop-picker" {
      * @default 'MediumQuality'
      */
     compressVideoPreset?: CompressVideoPresets;
+    compressVideo?: boolean;
   };
 
   type AnyOptions = Omit<ImageOptions, "mediaType"> &
